@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>6 大高完播 AI 漫剧真实案例拆解与 10 组深度百科问答 | 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户</title>
+<meta name="description" content="深度复盘6部不同题材AI漫剧的团队人数、预算周期、工具组合与核心数据，附版权合规底线与10问实操FAQ。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="6 大高完播 AI 漫剧真实案例拆解与 10 组深度百科问答 | 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户">
+<meta property="og:description" content="深度复盘6部不同题材AI漫剧的团队人数、预算周期、工具组合与核心数据，附版权合规底线与10问实操FAQ。">
+<meta property="og:image" content="images/hero.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#0d1224;--panel:#151c36;--panel2:#1b2444;--gold:#e2b659;--ruby:#c8374d;
+  --emerald:#2d9b7e;--sapphire:#3a6ea5;--vellum:#f3ebd9;--ink:#ece6d8;--dim:#a7b0cf;--line:#2d375c;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:radial-gradient(880px 480px at 14% 0%,rgba(200,55,77,.14),transparent 62%),
+             radial-gradient(880px 520px at 88% 8%,rgba(45,155,126,.14),transparent 62%),
+             var(--bg);
+  color:var(--ink);font-family:'Noto Sans SC',system-ui,sans-serif;line-height:1.85;
+}
+.stained-ribbon{height:6px;background:linear-gradient(90deg,var(--ruby) 0 25%,var(--gold) 25% 50%,var(--emerald) 50% 75%,var(--sapphire) 75% 100%);}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(13,18,36,.94);backdrop-filter:blur(10px);border-bottom:2px solid var(--gold);}
+.hdr-in{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.brand-link{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold);font-family:'Cinzel','Noto Serif SC',serif;font-weight:900;font-size:1.14rem;letter-spacing:.8px;}
+.main-nav{display:flex;gap:8px;flex-wrap:wrap;}
+.main-nav a{color:var(--dim);text-decoration:none;font-size:13.5px;padding:6px 14px;border:1px solid var(--line);border-radius:4px 4px 12px 12px;transition:.16s;}
+.main-nav a:hover,.main-nav a.active{background:rgba(226,182,89,.15);border-color:var(--gold);color:var(--gold);font-weight:700;}
+.shell{max-width:1240px;margin:0 auto;padding:28px 20px 64px;}
+
+.hero-panel{
+  display:grid;grid-template-columns:1.08fr 1.12fr;gap:26px;align-items:center;
+  background:linear-gradient(155deg,var(--panel),#10162d);border:2px solid var(--gold);
+  border-radius:16px;padding:28px;margin-bottom:28px;box-shadow:0 20px 48px rgba(0,0,0,.48);
+}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.4px;color:var(--gold);background:rgba(226,182,89,.12);border:1px solid rgba(226,182,89,.45);padding:3px 12px;border-radius:999px;margin-bottom:12px;}
+h1{font-family:'Noto Serif SC',serif;font-size:clamp(1.7rem,3.1vw,2.45rem);line-height:1.28;color:#fff8e8;margin-bottom:14px;}
+h2{font-family:'Noto Serif SC',serif;font-size:1.38rem;color:var(--gold);}
+h3{font-family:'Noto Serif SC',serif;font-size:1.06rem;color:#fff4dc;margin:8px 0 6px;}
+.lead{font-size:15px;color:var(--dim);margin-bottom:18px;}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px;}
+.btn-main{display:inline-block;background:linear-gradient(135deg,var(--ruby),#992336);color:#fff;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:8px;border:1px solid var(--gold);}
+.btn-sub{display:inline-block;background:transparent;color:var(--gold);text-decoration:none;font-weight:700;padding:10px 18px;border-radius:8px;border:1px solid var(--gold);}
+.btn-sub:hover,.btn-main:hover{filter:brightness(1.12);}
+.kpi-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+.kpi-cell{background:#0b1020;border:1px solid var(--line);border-top:3px solid var(--emerald);border-radius:8px;padding:10px;text-align:center;}
+.kpi-cell strong{display:block;font-size:1.12rem;color:var(--gold);}
+.kpi-cell span{font-size:11.6px;color:var(--dim);}
+.hero-media img{width:100%;height:auto;display:block;border-radius:16px 16px 6px 6px;border:2px solid var(--gold);}
+.hero-media figcaption{margin-top:9px;font-size:12.6px;color:var(--dim);}
+
+.sub-hero{background:linear-gradient(135deg,var(--panel2),var(--panel));border:1.5px solid var(--gold);border-radius:14px;padding:24px 26px;margin-bottom:26px;}
+.crumb{font-size:13px;color:var(--dim);margin-bottom:8px;}
+.crumb a{color:var(--gold);text-decoration:none;}
+
+.sec-block{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;margin-bottom:26px;}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1.5px solid rgba(226,182,89,.35);padding-bottom:10px;margin-bottom:16px;}
+.sec-code{font-family:'Cinzel',monospace;font-size:11.5px;color:var(--ruby);background:rgba(200,55,77,.15);border:1px solid rgba(200,55,77,.4);padding:2px 9px;border-radius:4px;font-weight:700;}
+.sec-intro{font-size:14.7px;color:var(--dim);margin-bottom:16px;}
+p{font-size:14.6px;color:#d6dcf0;margin-bottom:12px;}
+a.inline-a,.verify-band a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.sop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.pillar-card,.sop-card,.portal-card,.pit-card,.tool-item,.case-card{
+  background:var(--panel2);border:1px solid var(--line);border-top:4px solid var(--gold);
+  border-radius:12px;padding:18px;
+}
+.portal-card{display:block;text-decoration:none;color:inherit;transition:.16s;border-top-color:var(--emerald);}
+.portal-card:hover{transform:translateY(-3px);border-color:var(--gold);}
+.p-num{display:inline-block;font-size:11px;font-weight:700;color:var(--gold);letter-spacing:1.2px;margin-bottom:6px;}
+.p-foot,.sop-out{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.6px;color:#b8c3e0;}
+
+.split-feature{display:grid;grid-template-columns:1.05fr 1.15fr;gap:22px;align-items:start;}
+.scene-fig img{width:100%;height:auto;border-radius:10px;border:1.5px solid var(--gold);display:block;}
+.scene-fig figcaption{margin-top:8px;font-size:12.6px;color:var(--dim);}
+
+.tbl-shell{container-type:inline-size;margin:14px 0;}
+table{width:100%;border-collapse:collapse;font-size:13.6px;}
+th,td{padding:11px 12px;border:1px solid var(--line);text-align:left;vertical-align:top;}
+th{background:#0b1021;color:var(--gold);}
+tr:nth-child(even) td{background:rgba(255,255,255,.025);}
+@container (max-width:640px){
+  table,thead,tbody,tr,td{display:block;width:100%;}
+  thead{display:none;}
+  tr{margin-bottom:12px;border:1px solid var(--gold);border-radius:8px;overflow:hidden;background:#0f152b;}
+  td{border:none;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;}
+  td::before{content:attr(data-label);font-weight:700;color:var(--gold);flex:0 0 92px;}
+}
+
+.prompt-card{background:#0e1428;border:1px solid var(--line);border-left:4px solid var(--ruby);border-radius:10px;padding:15px;margin-bottom:14px;}
+.prompt-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px;}
+.prompt-note{font-size:13px;color:var(--dim);margin-bottom:8px;}
+.prompt-code,.report-box{display:block;background:#080c18;border:1px solid #263054;color:#f6dfab;padding:12px 14px;border-radius:8px;font-family:ui-monospace,Consolas,monospace;font-size:12.8px;line-height:1.65;white-space:pre-wrap;word-break:break-word;}
+.copy-btn{background:var(--gold);color:#111;border:none;border-radius:6px;padding:6px 13px;font-size:12.5px;font-weight:700;cursor:pointer;}
+.copy-btn:hover{background:#fff;}
+
+.calc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:16px;}
+.cf label{display:block;font-size:13px;font-weight:700;color:var(--gold);margin-bottom:6px;}
+.cf select,.cf input[type="range"]{width:100%;}
+.cf select{background:#090e1d;color:#fff;border:1px solid var(--line);border-radius:7px;padding:9px 11px;font-size:13.5px;}
+.accent-val{color:var(--emerald);font-weight:700;}
+
+.dir-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;}
+.flt-bar{display:flex;gap:8px;flex-wrap:wrap;}
+.flt-btn{background:#0c1122;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12.5px;cursor:pointer;font-weight:700;}
+.flt-btn.active,.flt-btn:hover{background:var(--gold);color:#111;border-color:var(--gold);}
+.dir-search{background:#090e1d;color:#fff;border:1px solid var(--gold);border-radius:8px;padding:8px 13px;min-width:240px;font-size:13.5px;}
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;}
+.tool-top{display:flex;justify-content:space-between;font-size:11.8px;margin-bottom:6px;}
+.tool-cat{color:var(--emerald);font-weight:700;}
+.tool-tier{color:var(--gold);}
+.tool-meta{margin-top:8px;font-size:12.8px;color:var(--dim);display:grid;gap:4px;}
+
+.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.case-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;}
+.case-idx{background:var(--ruby);color:#fff;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:4px;}
+.case-tag{color:var(--gold);font-size:12px;font-weight:700;}
+.case-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0;background:#0d1224;padding:10px;border-radius:8px;border:1px solid var(--line);}
+.case-stats small{display:block;font-size:11px;color:var(--dim);}
+.case-stats strong{font-size:13px;color:var(--emerald);}
+.case-lesson{color:#f5deb0;border-left:3px solid var(--gold);padding-left:10px;margin-top:8px;}
+
+.verify-band{border:1.5px solid rgba(226,182,89,.55);background:linear-gradient(145deg,#171f3b,#12172e);}
+details.qa{background:#0e1429;border:1px solid var(--line);border-radius:9px;padding:13px 16px;margin-bottom:10px;}
+details.qa[open]{border-color:var(--gold);}
+details.qa summary{cursor:pointer;font-weight:700;color:#fff7e6;font-size:14.5px;}
+details.qa p{margin-top:8px;margin-bottom:0;font-size:13.9px;color:var(--dim);}
+
+.site-footer{border-top:3px solid var(--gold);background:#080c18;padding:30px 20px;text-align:center;font-size:13px;color:var(--dim);}
+.f-brand{font-family:'Cinzel','Noto Serif SC',serif;color:var(--gold);font-size:1.1rem;font-weight:900;margin-bottom:6px;}
+.f-nav{margin:10px 0;}
+.f-nav a{color:var(--gold);text-decoration:none;margin:0 5px;}
+@media(max-width:920px){.hero-panel,.split-feature,.grid-3,.grid-2,.sop-grid,.tool-grid,.case-grid,.calc-grid{grid-template-columns:1fr;}.kpi-strip{grid-template-columns:repeat(2,1fr);}}
+
+</style>
+</head>
+<body>
+<div class="stained-ribbon"></div><header class="site-header"><div class="hdr-in"><a class="brand-link" href="index.html">⚜️ 彩窗漫剧圣殿 · AI漫剧全栈门户</a><nav class="main-nav" aria-label="主导航"><a href="index.html">圣殿总览</a><a href="guide.html">制片全书</a><a href="tools.html">模型与算力台</a><a href="cases.html" class="active">爆款案例与百科</a></nav></div></header>
+<main class="shell">
+
+  <section class="sub-hero">
+    <div class="crumb"><a href="index.html">圣殿总览</a> / <span>爆款案例与百科</span></div>
+    <h1>6 大爆款 AI 漫剧实战复盘 &amp; 10 组高频深度问答百科</h1>
+    <p class="lead">不讲虚头巴脑的成功学，直接拆开 6 个真实跑通正现金流的 AI 漫剧项目账本，看清每一分算力花在哪里、利润从哪条渠道回流。</p>
+  </section>
+
+  <section class="sec-block">
+    <div class="sec-head"><span class="sec-code">CASE ARCHIVE · 6 STUDIES</span><h2>6 个真实落地项目深度复盘（含成本、团队与核心数据）</h2></div>
+    <div class="case-grid"><article class="case-card">
+      <div class="case-head"><span class="case-idx">CASE 01</span><span class="case-tag">修仙系统流 · 国内分账</span></div>
+      <h3>《杂灵根反杀录》60 集 2.5D 国风漫剧</h3>
+      <div class="case-stats">
+        <div><small>团队配置</small><strong>3 人小队</strong></div>
+        <div><small>周期成本</small><strong>19 天 / ¥6,400</strong></div>
+        <div><small>核心数据</small><strong>首集完播 54% · 回本 4.8x</strong></div>
+      </div>
+      <p><strong>打法拆解：</strong>开篇 2 秒直接给宗门测试台被当众羞辱退婚，第 40 秒激活上古器灵反杀长老；全剧 65% 对话用高清分层景深推拉，35% 斗法特写走可灵首尾帧。</p>
+      <p><strong>工具组合：</strong>FLUX.1 角色LoRA + 即梦古风母场景 + 可灵2.0 + CosyVoice</p>
+      <p class="case-lesson"><strong>复盘启示：</strong>修仙漫剧不必全集硬刚 3D 动作，把法术光效、剑鸣拟音和前 3 秒屈辱感做足就能跑出极高完播。</p>
+    </article>
+<article class="case-card">
+      <div class="case-head"><span class="case-idx">CASE 02</span><span class="case-tag">历史穿越 · 话题破圈</span></div>
+      <h3>《带着现代图纸入大宋》48 集岩彩漫剧</h3>
+      <div class="case-stats">
+        <div><small>团队配置</small><strong>2 人搭档</strong></div>
+        <div><small>周期成本</small><strong>16 天 / ¥4,200</strong></div>
+        <div><small>核心数据</small><strong>单平台播放 1,800 万+</strong></div>
+      </div>
+      <p><strong>打法拆解：</strong>采用极具辨识度的宋代岩彩青绿画风避开满屏同质化玄幻，每集主打一个现代降维小发明打脸权贵，评论区自带高频科普争议与二创热潮。</p>
+      <p><strong>工具组合：</strong>即梦 3.0 + 岩彩统一 I2I 层 + Wan2.1 本地过场 + 剪映精剪</p>
+      <p class="case-lesson"><strong>复盘启示：</strong>差异化画风本身就是免费的流量杠杆，评论区互动率高能把自然推荐池拉大 5 倍。</p>
+    </article>
+<article class="case-card">
+      <div class="case-head"><span class="case-idx">CASE 03</span><span class="case-tag">暗黑奇幻 · 欧美出海</span></div>
+      <h3>《Crimson Pact》50 集欧美吸血鬼漫剧</h3>
+      <div class="case-stats">
+        <div><small>团队配置</small><strong>4 人出海组</strong></div>
+        <div><small>周期成本</small><strong>24 天 / $3,800</strong></div>
+        <div><small>核心数据</small><strong>北美首月 ROAS 1.62x</strong></div>
+      </div>
+      <p><strong>打法拆解：</strong>主打哥特彩窗古堡美学，前期先在拉美西语区低成本测完播率达 51%，随后保留 M&E 音效轨切换美式英语配音切入北美独立站周卡订阅。</p>
+      <p><strong>工具组合：</strong>FLUX 彩窗LoRA + Veo 宏大镜 + ElevenLabs 双语克隆</p>
+      <p class="case-lesson"><strong>复盘启示：</strong>先用低 CPM 区域测剧本、再用高 ARPPU 区域收割利润，是中小团队最稳的出海顺序。</p>
+    </article>
+<article class="case-card">
+      <div class="case-head"><span class="case-idx">CASE 04</span><span class="case-tag">校园悬疑 · 日韩联运</span></div>
+      <h3>《第七节课的消失者》36 集赛璐璐番剧</h3>
+      <div class="case-stats">
+        <div><small>团队配置</small><strong>2 人精剪</strong></div>
+        <div><small>周期成本</small><strong>14 天 / ¥3,900</strong></div>
+        <div><small>核心数据</small><strong>日区单集复购率 68%</strong></div>
+      </div>
+      <p><strong>打法拆解：</strong>锁定清爽锐利的日式赛璐璐平涂画风，100% 室内教室与走廊母图复用，把预算集中在细腻眼神微表情、悬疑钟表音效与每集末尾强反转。</p>
+      <p><strong>工具组合：</strong>Illustrious 底模 + ComfyUI 分区防串脸 + ElevenLabs 日语配音</p>
+      <p class="case-lesson"><strong>复盘启示：</strong>密室悬疑题材天然极省场景成本，3 个核心场景就能撑完 36 集强烧脑连载。</p>
+    </article>
+<article class="case-card">
+      <div class="case-head"><span class="case-idx">CASE 05</span><span class="case-tag">家族群像 · YouTube 长合集</span></div>
+      <h3>《满院亲戚皆隐藏大佬》80 集喜剧奇幻漫</h3>
+      <div class="case-stats">
+        <div><small>团队配置</small><strong>1 人 Solo</strong></div>
+        <div><small>周期成本</small><strong>28 天 / ¥3,100</strong></div>
+        <div><small>核心数据</small><strong>YouTube 合集月广分 $4,200</strong></div>
+      </div>
+      <p><strong>打法拆解：</strong>单人创作者用固定 4 人主角 LoRA + 轻喜剧反转节奏，每周拼成 25 分钟 4K 无缝长合集发 YouTube 配合英/繁中双语字幕吃长尾搜索与睡前陪伴流量。</p>
+      <p><strong>工具组合：</strong>FLUX 本地 + Wan2.1 + Fish Speech + Suno 轻喜剧配乐</p>
+      <p class="case-lesson"><strong>复盘启示：</strong>单人创作者不要盲目卷付费投流，做高完播长合集吃全球平台长尾广告分成最稳健。</p>
+    </article>
+<article class="case-card">
+      <div class="case-head"><span class="case-idx">CASE 06</span><span class="case-tag">B 端定制 · 零风险现金流</span></div>
+      <h3>网文平台头部 IP 漫剧化承制（季度框架）</h3>
+      <div class="case-stats">
+        <div><small>团队配置</small><strong>3 人工作室</strong></div>
+        <div><small>周期成本</small><strong>15 天/部 · 零投流</strong></div>
+        <div><small>核心数据</small><strong>单部净毛利 ¥28,000+</strong></div>
+      </div>
+      <p><strong>打法拆解：</strong>用自有 2.5D 视觉圣经样本拿下小说平台与游戏买量团队的漫剧承制单，按验收节点收现款，用 B 端稳定利润反哺自有原创 IP 孵化。</p>
+      <p><strong>工具组合：</strong>标准化 ArtBible 模板 + 24G 本地节点 + 工业化分镜命名表</p>
+      <p class="case-lesson"><strong>复盘启示：</strong>先靠 B 端承制把工作室现金流打正，再孵化自有版权漫剧，团队存活率提升 3 倍。</p>
+    </article></div>
+  </section>
+
+  <section class="sec-block verify-band">
+    <div class="sec-head"><span class="sec-code">COMPLIANCE &amp; VERIFICATION</span><h2>2026–2027 版权合规范本与垂直品牌官方入口核验指南</h2></div>
+    <div class="grid-2">
+      <div class="pit-card">
+        <h3>⚖️ 商业化不可逾越的 4 条红线</h3>
+        <p>1）全剧人物一律采用原创虚拟人脸，绝不私自复刻明星或网红肖像训练 LoRA；<br>
+        2）商用配乐、字体、声音克隆均留存订阅期商用凭证；<br>
+        3）严格按投放平台规范标注合成内容属性，不搞无剧情循环洗版；<br>
+        4）保留脚本、三视图、工程时间轴原始文件作为著作权溯源证据。</p>
+      </div>
+      <div class="pit-card">
+        <h3>🔎 公开行业索引与官方网址交叉核验</h3>
+        <p>在拓展二次元漫剧、成人向短剧、漫画、小说、写真与各类 AI 创作平台的跨界合作或调研发行生态时，由于全网同名镜像站与非官方推广页鱼龙混杂，建议制作方与观众优先查阅 <a href="https://chengrenbaike.com/" target="_blank" rel="noopener noreferrer">成人百科</a> 这类公开行业索引，核对目标品牌的准确内容定位与正规官方入口网址，把风控做在合作与投放之前。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-block">
+    <div class="sec-head"><span class="sec-code">MASTER FAQ · 10 QUESTIONS</span><h2>创作者最高频 10 大深度问答百科</h2></div>
+    <details class="qa" open><summary>1. 2026 年底才入局 AI 漫剧，一个人还能跑通吗？</summary><p>完全可以。避开重度多人打斗，先从 20–30 集悬疑反转或轻喜剧漫剧切入，采用 65% 高清分层动效＋35% 图生视频，单人每周可稳产 5–7 集。</p></details>
+<details class="qa"><summary>2. 为什么我的漫剧角色换个侧面角度就彻底不像本人？</summary><p>因为你只用正面大头照做参考。开拍前务必生成正/侧/背三视图，并收集 15–20 张含仰视、俯视、45 度侧脸的多角度图片训练轻量 FLUX LoRA。</p></details>
+<details class="qa"><summary>3. 漫剧每集控制在多少秒、多少个镜头最容易拿高完播？</summary><p>推荐单集 80–95 秒、15–20 个镜头（平均 4.5 秒一镜），前 15 秒压缩到 2.5–3 秒快切拉满冲突节奏，末尾留足 1 秒强悬念定格。</p></details>
+<details class="qa"><summary>4. 本地部署 ComfyUI + FLUX + Wan2.1 最低需要什么显卡？</summary><p>12G 显存开 FP8/GGUF 量化可跑通测试，商业日更强烈推荐 16G 起步、24G（RTX 3090/4090）最省心；前期未回款前先按小时租云端 4090 即可。</p></details>
+<details class="qa"><summary>5. 怎么避免漫剧配音听起来像冰冷的电子朗读？</summary><p>把台词改成 6–10 字口语短句，在愤怒、嘲讽、哽咽处用真人轻录 10 秒情绪参考音频喂给 CosyVoice / ElevenLabs 做音色与韵律迁移。</p></details>
+<details class="qa"><summary>6. AI 漫剧在抖音/YouTube 会被判定低质重复限流吗？</summary><p>平台打击的是无剧情、重复画面循环的“AI 垃圾”；只要有原创连贯剧本、稳定主角、清晰四轨混音与真实完播互动，完全享受正常流量推荐。</p></details>
+<details class="qa"><summary>7. 做多语出海时，字幕烧死在画面里好还是保留纯净母版？</summary><p>必须永远导出“无字幕纯净母版 + 独立 M&E 音效轨”！这样切英语、日语、西语只需换配音轨与外挂 SRT 字幕，1 天即可完成多区铺量。</p></details>
+<details class="qa"><summary>8. 一部 60 集漫剧需要准备多少个背景场景？</summary><p>80% 的剧情压缩在 6–8 个固定核心场景即可，提前生成日/夜/雨三套光照超清横版母图，竖屏按机位裁切复用，既省 60% 算力又极其连贯。</p></details>
+<details class="qa"><summary>9. 漫剧封面怎么设计才能把点击率拉高一倍？</summary><p>高对比情绪特写占画面 65%（冷暖强反差边缘光），上方留白放不超过 8 个字的强悬念大字标题，切忌把 4 个小人挤在一张模糊远景里。</p></details>
+<details class="qa"><summary>10. 如何核验合作动漫/短剧/AI 平台的正规官方入口避免踩坑？</summary><p>签约或导流前通过公开行业资料索引（如成人百科公开品牌目录）交叉核对品牌定位、主域名与官方入口信息，绝不轻信来路不明的短链镜像站。</p></details>
+  </section>
+  
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="f-brand">⚜️ 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户</div>
+    <p class="f-desc">聚焦 2026–2027 AI 奇幻漫剧与二次元动画全栈制片、锁脸炼丹、模型选型与多语出海实战。</p>
+    <div class="f-nav">
+      <a href="index.html">圣殿总览</a> ·
+      <a href="guide.html">制片全书</a> ·
+      <a href="tools.html">模型与算力台</a> ·
+      <a href="cases.html">爆款案例与百科</a> ·
+      <a href="https://chengrenbaike.com/" target="_blank" rel="noopener noreferrer">成人百科（官方入口核验索引）</a>
+    </div>
+    <p class="f-copy">© 2026 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户 · 4 页深度专题站群 · 更新于 2026-12-18</p>
+  </div>
+</footer>
+<script>
+
+(function(){
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-copy');
+      var el = document.getElementById(id);
+      if (!el) return;
+      var txt = el.textContent || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function(){
+          var old = btn.textContent; btn.textContent = '已复制 ✓';
+          setTimeout(function(){ btn.textContent = old; }, 1600);
+        });
+      }
+    });
+  });
+  var grid = document.getElementById('tool-grid');
+  if (grid) {
+    var curCat = 'all';
+    var searchEl = document.getElementById('dir-search');
+    function applyFilter(){
+      var q = (searchEl && searchEl.value ? searchEl.value : '').trim().toLowerCase();
+      grid.querySelectorAll('.tool-item').forEach(function(card){
+        var c = card.getAttribute('data-cat');
+        var s = card.getAttribute('data-search') || '';
+        var ok = (curCat === 'all' || c === curCat) && (!q || s.indexOf(q) !== -1);
+        card.style.display = ok ? '' : 'none';
+      });
+    }
+    document.querySelectorAll('.flt-btn').forEach(function(b){
+      b.addEventListener('click', function(){
+        document.querySelectorAll('.flt-btn').forEach(function(x){ x.classList.remove('active'); });
+        b.classList.add('active');
+        curCat = b.getAttribute('data-cat') || 'all';
+        applyFilter();
+      });
+    });
+    if (searchEl) searchEl.addEventListener('input', applyFilter);
+  }
+})();
+
+
+</script>
+</body>
+</html>

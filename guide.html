@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>六阶段 AI 漫剧工业化制片全书与 Prompt 模板库 | 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户</title>
+<meta name="description" content="涵盖AI漫剧立项、三视图定妆、ComfyUI节点、图生视频混搭、配音拟音与6大故障排障完整实操手册。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="六阶段 AI 漫剧工业化制片全书与 Prompt 模板库 | 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户">
+<meta property="og:description" content="涵盖AI漫剧立项、三视图定妆、ComfyUI节点、图生视频混搭、配音拟音与6大故障排障完整实操手册。">
+<meta property="og:image" content="images/hero.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#0d1224;--panel:#151c36;--panel2:#1b2444;--gold:#e2b659;--ruby:#c8374d;
+  --emerald:#2d9b7e;--sapphire:#3a6ea5;--vellum:#f3ebd9;--ink:#ece6d8;--dim:#a7b0cf;--line:#2d375c;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:radial-gradient(880px 480px at 14% 0%,rgba(200,55,77,.14),transparent 62%),
+             radial-gradient(880px 520px at 88% 8%,rgba(45,155,126,.14),transparent 62%),
+             var(--bg);
+  color:var(--ink);font-family:'Noto Sans SC',system-ui,sans-serif;line-height:1.85;
+}
+.stained-ribbon{height:6px;background:linear-gradient(90deg,var(--ruby) 0 25%,var(--gold) 25% 50%,var(--emerald) 50% 75%,var(--sapphire) 75% 100%);}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(13,18,36,.94);backdrop-filter:blur(10px);border-bottom:2px solid var(--gold);}
+.hdr-in{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.brand-link{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold);font-family:'Cinzel','Noto Serif SC',serif;font-weight:900;font-size:1.14rem;letter-spacing:.8px;}
+.main-nav{display:flex;gap:8px;flex-wrap:wrap;}
+.main-nav a{color:var(--dim);text-decoration:none;font-size:13.5px;padding:6px 14px;border:1px solid var(--line);border-radius:4px 4px 12px 12px;transition:.16s;}
+.main-nav a:hover,.main-nav a.active{background:rgba(226,182,89,.15);border-color:var(--gold);color:var(--gold);font-weight:700;}
+.shell{max-width:1240px;margin:0 auto;padding:28px 20px 64px;}
+
+.hero-panel{
+  display:grid;grid-template-columns:1.08fr 1.12fr;gap:26px;align-items:center;
+  background:linear-gradient(155deg,var(--panel),#10162d);border:2px solid var(--gold);
+  border-radius:16px;padding:28px;margin-bottom:28px;box-shadow:0 20px 48px rgba(0,0,0,.48);
+}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.4px;color:var(--gold);background:rgba(226,182,89,.12);border:1px solid rgba(226,182,89,.45);padding:3px 12px;border-radius:999px;margin-bottom:12px;}
+h1{font-family:'Noto Serif SC',serif;font-size:clamp(1.7rem,3.1vw,2.45rem);line-height:1.28;color:#fff8e8;margin-bottom:14px;}
+h2{font-family:'Noto Serif SC',serif;font-size:1.38rem;color:var(--gold);}
+h3{font-family:'Noto Serif SC',serif;font-size:1.06rem;color:#fff4dc;margin:8px 0 6px;}
+.lead{font-size:15px;color:var(--dim);margin-bottom:18px;}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px;}
+.btn-main{display:inline-block;background:linear-gradient(135deg,var(--ruby),#992336);color:#fff;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:8px;border:1px solid var(--gold);}
+.btn-sub{display:inline-block;background:transparent;color:var(--gold);text-decoration:none;font-weight:700;padding:10px 18px;border-radius:8px;border:1px solid var(--gold);}
+.btn-sub:hover,.btn-main:hover{filter:brightness(1.12);}
+.kpi-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+.kpi-cell{background:#0b1020;border:1px solid var(--line);border-top:3px solid var(--emerald);border-radius:8px;padding:10px;text-align:center;}
+.kpi-cell strong{display:block;font-size:1.12rem;color:var(--gold);}
+.kpi-cell span{font-size:11.6px;color:var(--dim);}
+.hero-media img{width:100%;height:auto;display:block;border-radius:16px 16px 6px 6px;border:2px solid var(--gold);}
+.hero-media figcaption{margin-top:9px;font-size:12.6px;color:var(--dim);}
+
+.sub-hero{background:linear-gradient(135deg,var(--panel2),var(--panel));border:1.5px solid var(--gold);border-radius:14px;padding:24px 26px;margin-bottom:26px;}
+.crumb{font-size:13px;color:var(--dim);margin-bottom:8px;}
+.crumb a{color:var(--gold);text-decoration:none;}
+
+.sec-block{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;margin-bottom:26px;}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1.5px solid rgba(226,182,89,.35);padding-bottom:10px;margin-bottom:16px;}
+.sec-code{font-family:'Cinzel',monospace;font-size:11.5px;color:var(--ruby);background:rgba(200,55,77,.15);border:1px solid rgba(200,55,77,.4);padding:2px 9px;border-radius:4px;font-weight:700;}
+.sec-intro{font-size:14.7px;color:var(--dim);margin-bottom:16px;}
+p{font-size:14.6px;color:#d6dcf0;margin-bottom:12px;}
+a.inline-a,.verify-band a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.sop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.pillar-card,.sop-card,.portal-card,.pit-card,.tool-item,.case-card{
+  background:var(--panel2);border:1px solid var(--line);border-top:4px solid var(--gold);
+  border-radius:12px;padding:18px;
+}
+.portal-card{display:block;text-decoration:none;color:inherit;transition:.16s;border-top-color:var(--emerald);}
+.portal-card:hover{transform:translateY(-3px);border-color:var(--gold);}
+.p-num{display:inline-block;font-size:11px;font-weight:700;color:var(--gold);letter-spacing:1.2px;margin-bottom:6px;}
+.p-foot,.sop-out{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.6px;color:#b8c3e0;}
+
+.split-feature{display:grid;grid-template-columns:1.05fr 1.15fr;gap:22px;align-items:start;}
+.scene-fig img{width:100%;height:auto;border-radius:10px;border:1.5px solid var(--gold);display:block;}
+.scene-fig figcaption{margin-top:8px;font-size:12.6px;color:var(--dim);}
+
+.tbl-shell{container-type:inline-size;margin:14px 0;}
+table{width:100%;border-collapse:collapse;font-size:13.6px;}
+th,td{padding:11px 12px;border:1px solid var(--line);text-align:left;vertical-align:top;}
+th{background:#0b1021;color:var(--gold);}
+tr:nth-child(even) td{background:rgba(255,255,255,.025);}
+@container (max-width:640px){
+  table,thead,tbody,tr,td{display:block;width:100%;}
+  thead{display:none;}
+  tr{margin-bottom:12px;border:1px solid var(--gold);border-radius:8px;overflow:hidden;background:#0f152b;}
+  td{border:none;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;}
+  td::before{content:attr(data-label);font-weight:700;color:var(--gold);flex:0 0 92px;}
+}
+
+.prompt-card{background:#0e1428;border:1px solid var(--line);border-left:4px solid var(--ruby);border-radius:10px;padding:15px;margin-bottom:14px;}
+.prompt-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px;}
+.prompt-note{font-size:13px;color:var(--dim);margin-bottom:8px;}
+.prompt-code,.report-box{display:block;background:#080c18;border:1px solid #263054;color:#f6dfab;padding:12px 14px;border-radius:8px;font-family:ui-monospace,Consolas,monospace;font-size:12.8px;line-height:1.65;white-space:pre-wrap;word-break:break-word;}
+.copy-btn{background:var(--gold);color:#111;border:none;border-radius:6px;padding:6px 13px;font-size:12.5px;font-weight:700;cursor:pointer;}
+.copy-btn:hover{background:#fff;}
+
+.calc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:16px;}
+.cf label{display:block;font-size:13px;font-weight:700;color:var(--gold);margin-bottom:6px;}
+.cf select,.cf input[type="range"]{width:100%;}
+.cf select{background:#090e1d;color:#fff;border:1px solid var(--line);border-radius:7px;padding:9px 11px;font-size:13.5px;}
+.accent-val{color:var(--emerald);font-weight:700;}
+
+.dir-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;}
+.flt-bar{display:flex;gap:8px;flex-wrap:wrap;}
+.flt-btn{background:#0c1122;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12.5px;cursor:pointer;font-weight:700;}
+.flt-btn.active,.flt-btn:hover{background:var(--gold);color:#111;border-color:var(--gold);}
+.dir-search{background:#090e1d;color:#fff;border:1px solid var(--gold);border-radius:8px;padding:8px 13px;min-width:240px;font-size:13.5px;}
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;}
+.tool-top{display:flex;justify-content:space-between;font-size:11.8px;margin-bottom:6px;}
+.tool-cat{color:var(--emerald);font-weight:700;}
+.tool-tier{color:var(--gold);}
+.tool-meta{margin-top:8px;font-size:12.8px;color:var(--dim);display:grid;gap:4px;}
+
+.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.case-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;}
+.case-idx{background:var(--ruby);color:#fff;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:4px;}
+.case-tag{color:var(--gold);font-size:12px;font-weight:700;}
+.case-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0;background:#0d1224;padding:10px;border-radius:8px;border:1px solid var(--line);}
+.case-stats small{display:block;font-size:11px;color:var(--dim);}
+.case-stats strong{font-size:13px;color:var(--emerald);}
+.case-lesson{color:#f5deb0;border-left:3px solid var(--gold);padding-left:10px;margin-top:8px;}
+
+.verify-band{border:1.5px solid rgba(226,182,89,.55);background:linear-gradient(145deg,#171f3b,#12172e);}
+details.qa{background:#0e1429;border:1px solid var(--line);border-radius:9px;padding:13px 16px;margin-bottom:10px;}
+details.qa[open]{border-color:var(--gold);}
+details.qa summary{cursor:pointer;font-weight:700;color:#fff7e6;font-size:14.5px;}
+details.qa p{margin-top:8px;margin-bottom:0;font-size:13.9px;color:var(--dim);}
+
+.site-footer{border-top:3px solid var(--gold);background:#080c18;padding:30px 20px;text-align:center;font-size:13px;color:var(--dim);}
+.f-brand{font-family:'Cinzel','Noto Serif SC',serif;color:var(--gold);font-size:1.1rem;font-weight:900;margin-bottom:6px;}
+.f-nav{margin:10px 0;}
+.f-nav a{color:var(--gold);text-decoration:none;margin:0 5px;}
+@media(max-width:920px){.hero-panel,.split-feature,.grid-3,.grid-2,.sop-grid,.tool-grid,.case-grid,.calc-grid{grid-template-columns:1fr;}.kpi-strip{grid-template-columns:repeat(2,1fr);}}
+
+</style>
+</head>
+<body>
+<div class="stained-ribbon"></div><header class="site-header"><div class="hdr-in"><a class="brand-link" href="index.html">⚜️ 彩窗漫剧圣殿 · AI漫剧全栈门户</a><nav class="main-nav" aria-label="主导航"><a href="index.html">圣殿总览</a><a href="guide.html" class="active">制片全书</a><a href="tools.html">模型与算力台</a><a href="cases.html">爆款案例与百科</a></nav></div></header>
+<main class="shell">
+
+  <section class="sub-hero">
+    <div class="crumb"><a href="index.html">圣殿总览</a> / <span>制片全书</span></div>
+    <h1>AI 漫剧六阶段工业化制片全书（含 6 套大师 Prompt 与排障表）</h1>
+    <p class="lead">把单集 90 秒（16–20 镜）拆解成可并行流水线，让 2–3 人团队从第 1 集到第 60 集保持院线级画风与零换脸水准。</p>
+  </section>
+
+  <section class="sec-block">
+    <div class="sec-head"><span class="sec-code">WORKFLOW · 6 STAGES</span><h2>六阶段工业化全流程 SOP（从立项到多语封卷）</h2></div>
+    <div class="sop-grid">
+      <article class="sop-card"><span class="p-num">STEP 01</span><h3>剧本压缩与节拍切片</h3><p>将网文前 5 章核心冲突压进第 1 集前 45 秒；全集字数严格控制在 180–210 字，每 25 秒插入一次身份/战力/秘密反转。</p><div class="sop-out"><strong>交付物：</strong>秒级分镜表（Markdown / JSON）</div></article>
+<article class="sop-card"><span class="p-num">STEP 02</span><h3>角色三视图与 LoRA 炼丹</h3><p>先出 16:9 正/侧/背定妆图，扩展 18 张多角度多表情剧照在 FLUX.1 或 Illustrious 上训练 1200–1600 步轻量角色 LoRA。</p><div class="sop-out"><strong>交付物：</strong>角色资产包 + LoRA 权重文件</div></article>
+<article class="sop-card"><span class="p-num">STEP 03</span><h3>核心母场景与色卡锁定</h3><p>提炼全剧 80% 戏份所在的 6 个主场景，先批量出日景/夜景/战斗废墟三套超清母图，强制统一 60-30-10 色卡。</p><div class="sop-out"><strong>交付物：</strong>18 张 2K 场景母库底图</div></article>
+<article class="sop-card"><span class="p-num">STEP 04</span><h3>分层动效与真动态混搭</h3><p>对话文戏用分层图＋Live2D/眨眼口型＋缓推运镜；打斗大招与关键转场用可灵/Vidu/Wan2.1 首尾帧约束生成真动态。</p><div class="sop-out"><strong>交付物：</strong>单集 18 条无损分镜片段</div></article>
+<article class="sop-card"><span class="p-num">STEP 05</span><h3>声纹配音与拟音母带</h3><p>给常驻主角绑定固定 Voice ID，铺底 -28dB 空间环境音，卡点加入剑鸣、法阵与衣料摩擦拟音，整集响度校准至 -14 LUFS。</p><div class="sop-out"><strong>交付物：</strong>中文成片轨 + 独立 M&E 国际轨</div></article>
+<article class="sop-card"><span class="p-num">STEP 06</span><h3>前 5 集测流与整季封卷</h3><p>上线前用 CTR 体检筛选 3 版高对比封面，小额测流验证前 3 秒留存 > 50% 后启动整季 60 集日更排期。</p><div class="sop-out"><strong>交付物：</strong>60 集母版 + 多语 SRT 字幕包</div></article>
+    </div>
+  </section>
+
+  <section class="sec-block">
+    <div class="sec-head"><span class="sec-code">PARAMETERS · SPECS</span><h2>ComfyUI 与主流生图模型关键参数红线对照表</h2></div>
+    <div class="tbl-shell"><table><thead><tr><th>控制维度</th><th>推荐参数区间</th><th>过高风险</th><th>过低风险</th><th>实操微调建议</th></tr></thead><tbody>
+<tr><td data-label="控制维度"><strong>角色 LoRA 权重</strong></td><td data-label="推荐参数区间">0.72 – 0.85</td><td data-label="过高风险">面部僵硬、服装被焊死难换装</td><td data-label="过低风险">换角度立刻变脸失去辨识度</td><td data-label="实操微调建议">特写 0.82，远景动作 0.72</td></tr>
+<tr><td data-label="控制维度"><strong>I2I 风格统一降噪</strong></td><td data-label="推荐参数区间">0.18 – 0.25</td><td data-label="过高风险">破坏原构图与人物手脚结构</td><td data-label="过低风险">无法抹平不同底模线条粗细差异</td><td data-label="实操微调建议">全集关键帧批跑同一 Denoise 0.21</td></tr>
+<tr><td data-label="控制维度"><strong>图生视频运动幅度</strong></td><td data-label="推荐参数区间">0.45 – 0.62</td><td data-label="过高风险">武器弯曲、五官撕裂变形</td><td data-label="过低风险">画面像 PPT 几乎看不出动作</td><td data-label="实操微调建议">文戏 0.45，施法打斗 0.60</td></tr>
+<tr><td data-label="控制维度"><strong>采样步数 (FLUX)</strong></td><td data-label="推荐参数区间">22 – 28 Steps</td><td data-label="过高风险">单图耗时翻倍且出现过度锐化</td><td data-label="过低风险">金属盔甲与指尖边缘糊成一团</td><td data-label="实操微调建议">Euler + Simple/Beta 调度器最稳</td></tr>
+<tr><td data-label="控制维度"><strong>引导系数 (CFG)</strong></td><td data-label="推荐参数区间">3.0 – 4.5 (FLUX) / 6–7 (SDXL)</td><td data-label="过高风险">色块烧焦、阴影死黑发灰</td><td data-label="过低风险">不听提示词指令乱加背景元素</td><td data-label="实操微调建议">配合动态提示词分段权重控制</td></tr>
+</tbody></table></div>
+  </section>
+
+  <section class="sec-block">
+    <div class="sec-head"><span class="sec-code">TEMPLATES · ONE-CLICK COPY</span><h2>6 套实战级提示词与脚本模板（一键复制直接用）</h2></div>
+    <div class="prompt-card"><div class="prompt-head"><strong>① 哥特彩窗奇幻主角定妆三视图（锁脸建档必备）</strong><button type="button" class="copy-btn" data-copy="prm-0">📋 一键复制</button></div><p class="prompt-note">生成后裁切多角度用于 FLUX LoRA 训练集，保证服装与脸型 100% 统一。</p><code id="prm-0" class="prompt-code">Character turnaround sheet of [角色年龄性别与发色], three full-body views (front, side profile, back) in neutral A-pose, wearing [深靛蓝金丝刺绣法袍与银质肩甲], intricate 2.5D Chinese donghua painterly style, crisp linework, soft cathedral studio lighting, plain neutral parchment background --ar 16:9</code></div>
+<div class="prompt-card"><div class="prompt-head"><strong>② 修仙/系统流前 3 秒觉醒爆发特写（适配可灵/Vidu）</strong><button type="button" class="copy-btn" data-copy="prm-1">📋 一键复制</button></div><p class="prompt-note">专门用于第 1 集开场 0–3 秒抓人眼球，单一推近运镜废片率最低。</p><code id="prm-1" class="prompt-code">Extreme cinematic close-up of [主角特征] opening glowing golden eyes amid swirling crimson and emerald energy runes, slow deliberate dolly-in camera movement, silk hair and tattered cloak whipping dramatically in shockwave wind, volumetric cathedral light beams, high-detail 2.5D anime film look, stable facial identity</code></div>
+<div class="prompt-card"><div class="prompt-head"><strong>③ 奇幻大殿高空定场广角（场景母库底图）</strong><button type="button" class="copy-btn" data-copy="prm-2">📋 一键复制</button></div><p class="prompt-note">一次生成 16:9 超清母图，竖屏漫剧可裁切左/中/右三个机位反复复用 15 集。</p><code id="prm-2" class="prompt-code">Grand gothic-oriental floating citadel throne hall, towering arched stained-glass windows casting ruby and cobalt light rays across polished obsidian floor, drifting incense mist, intricate carved pillars, epic scale architectural matte painting, 2.5D donghua background art, no characters --ar 16:9</code></div>
+<div class="prompt-card"><div class="prompt-head"><strong>④ 双人宿敌雨夜对峙过肩镜（防止串脸构图）</strong><button type="button" class="copy-btn" data-copy="prm-3">📋 一键复制</button></div><p class="prompt-note">前景虚化反派背影，焦点锁死主角情绪，兼顾戏剧张力与高锁脸率。</p><code id="prm-3" class="prompt-code">Over-the-shoulder medium shot on a rain-drenched ancient stone bridge at midnight, blurred dark-cloaked rival silhouette in foreground, sharp focus on [主角面部特征] gripping a glowing jade blade, steady slight handheld camera breathing, cool moonlight rim contrast with warm lantern sparks, 2.5D theatrical anime aesthetic</code></div>
+<div class="prompt-card"><div class="prompt-head"><strong>⑤ 赛璐璐悬疑番剧教室/密室心理戏</strong><button type="button" class="copy-btn" data-copy="prm-4">📋 一键复制</button></div><p class="prompt-note">适配日式二次元平涂赛璐璐风格，保留干净对口型区域。</p><code id="prm-4" class="prompt-code">Theatrical Japanese anime cel-shading style, medium close-up of [角色特征] seated beside a tall sunlit window casting sharp diagonal shadows, subtle eye blink and quiet determined expression, tripod-locked camera ready for lip-sync, crisp shadow edges, muted cobalt and warm ochre color key</code></div>
+<div class="prompt-card"><div class="prompt-head"><strong>⑥ 漫剧高点击率封面海报构图（无文字纯净底图）</strong><button type="button" class="copy-btn" data-copy="prm-5">📋 一键复制</button></div><p class="prompt-note">出图后再在剪映/PS 叠加不超过 8 字粗体悬念标题，点击率最稳。</p><code id="prm-5" class="prompt-code">High-impact vertical 9:16 anime key art poster composition, dynamic half-body portrait of [主角特征] framed by fractured golden halo and glowing crimson stained-glass shards, dramatic teal-and-gold split rim lighting, intense eye contact toward viewer, clean upper negative space for title layout, ultra-detailed painterly finish</code></div>
+  </section>
+
+  <section class="sec-block">
+    <div class="sec-head"><span class="sec-code">TROUBLESHOOTING · DEBUG</span><h2>6 大高频翻车故障与一线排障解法</h2></div>
+    <div class="grid-2">
+      <article class="pit-card"><h3>⚠️ 同一集里前后两镜画风一会儿厚涂、一会儿扁平二次元</h3><p><strong>根因：</strong>混用了即梦、Midjourney 与本地模型且未过统一风格重绘层。</p><p><strong>解法：</strong>全集所有底图统一走一遍 Denoise 0.20 的固定画风模型 I2I，并在剪辑阶段套用同一款胶片 LUT 与 2% 细颗粒。</p></article>
+<article class="pit-card"><h3>⚠️ 角色武器和法宝在运动镜头里融化成一根软面条</h3><p><strong>根因：</strong>复杂细长刚体在大幅度挥舞时超出视频模型物理约束。</p><p><strong>解法：</strong>挥剑大动作改用「起势蓄力帧 → 剑光残影特效切镜 → 落地收剑帧」三段快切，每段不超过 1.8 秒，燃感翻倍且零畸变。</p></article>
+<article class="pit-card"><h3>⚠️ 双人同框聊天镜头发生男女主五官互换串脸</h3><p><strong>根因：</strong>全局提示词同时注入两个角色 LoRA 未做区域隔离。</p><p><strong>解法：</strong>使用 ComfyUI Regional Prompter 左右分区绑定，或直接拆成正反打单人特写，串脸率彻底归零。</p></article>
+<article class="pit-card"><h3>⚠️ 全剧每个镜头都跑闭源视频 API，单集成本飙到 400 元</h3><p><strong>根因：</strong>没有区分“文戏分层动效镜头”与“核心真动态镜头”。</p><p><strong>解法：</strong>建立镜号分级制度：A 级特写/打斗跑云端闭源，B 级过场跑本地 Wan2.1，C 级对话用高清分层推拉＋口型同步，单集直降 65%。</p></article>
+<article class="pit-card"><h3>⚠️ 角色台词口型像木偶开合、眼神呆滞</h3><p><strong>根因：</strong>图生视频阶段没给角色微表情动作指令，或对口型裁切分辨率过低。</p><p><strong>解法：</strong>台词镜头优先选正面微侧 15 度以内中近景，确保面部占比大于画面 18%，配合带眨眼与轻微点头的微表情驱动模型。</p></article>
+<article class="pit-card"><h3>⚠️ 发到平台首播 200 播放量就被限流判低质</h3><p><strong>根因：</strong>前 3 秒静态画面过长、画面反复循环拼接触发 AI 洗版风控。</p><p><strong>解法：</strong>开篇 0.5 秒直接给高对比动态冲突，严禁重复复用同一段视频素材充数，并做好四轨混音提升真实互动评论。</p></article>
+    </div>
+  </section>
+
+  <section class="sec-block">
+    <div class="split-feature">
+      <figure class="scene-fig">
+        <img src="images/scene2.jpg" alt="雕花橡木桌上打开的奇幻分镜画册、发散彩虹光斑的水晶棱镜与黄铜分规特写" width="960" height="540" loading="lazy" decoding="async">
+        <figcaption>▲ 细节特写 · 先在分镜画册锁定色温与光束方向，再批量送入 ComfyUI 工作流。</figcaption>
+      </figure>
+      <div class="feature-copy">
+        <h3>🔗 下一步推荐动作</h3>
+        <p>把流程参数和提示词模板收藏好后，建议立刻进入 <a class="inline-a" href="tools.html">模型与算力台</a> 用互动计算器核定单集成本与模型组合，再去 <a class="inline-a" href="cases.html">爆款案例与百科</a> 对照 6 个真实落地项目复盘避坑。</p>
+        <p>在对接漫剧发行平台、漫画/小说版权改编方以及核查各类垂类 AI 创作工具官方入口时，可对照 <a class="inline-a" href="https://chengrenbaike.com/" target="_blank" rel="noopener noreferrer">成人百科</a> 的公开行业目录做好前置核验，减少渠道信息差。</p>
+      </div>
+    </div>
+  </section>
+  
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="f-brand">⚜️ 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户</div>
+    <p class="f-desc">聚焦 2026–2027 AI 奇幻漫剧与二次元动画全栈制片、锁脸炼丹、模型选型与多语出海实战。</p>
+    <div class="f-nav">
+      <a href="index.html">圣殿总览</a> ·
+      <a href="guide.html">制片全书</a> ·
+      <a href="tools.html">模型与算力台</a> ·
+      <a href="cases.html">爆款案例与百科</a> ·
+      <a href="https://chengrenbaike.com/" target="_blank" rel="noopener noreferrer">成人百科（官方入口核验索引）</a>
+    </div>
+    <p class="f-copy">© 2026 彩窗漫剧圣殿 · AI奇幻漫剧与二次元动画制片门户 · 4 页深度专题站群 · 更新于 2026-12-18</p>
+  </div>
+</footer>
+<script>
+
+(function(){
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-copy');
+      var el = document.getElementById(id);
+      if (!el) return;
+      var txt = el.textContent || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function(){
+          var old = btn.textContent; btn.textContent = '已复制 ✓';
+          setTimeout(function(){ btn.textContent = old; }, 1600);
+        });
+      }
+    });
+  });
+  var grid = document.getElementById('tool-grid');
+  if (grid) {
+    var curCat = 'all';
+    var searchEl = document.getElementById('dir-search');
+    function applyFilter(){
+      var q = (searchEl && searchEl.value ? searchEl.value : '').trim().toLowerCase();
+      grid.querySelectorAll('.tool-item').forEach(function(card){
+        var c = card.getAttribute('data-cat');
+        var s = card.getAttribute('data-search') || '';
+        var ok = (curCat === 'all' || c === curCat) && (!q || s.indexOf(q) !== -1);
+        card.style.display = ok ? '' : 'none';
+      });
+    }
+    document.querySelectorAll('.flt-btn').forEach(function(b){
+      b.addEventListener('click', function(){
+        document.querySelectorAll('.flt-btn').forEach(function(x){ x.classList.remove('active'); });
+        b.classList.add('active');
+        curCat = b.getAttribute('data-cat') || 'all';
+        applyFilter();
+      });
+    });
+    if (searchEl) searchEl.addEventListener('input', applyFilter);
+  }
+})();
+
+
+</script>
+</body>
+</html>
